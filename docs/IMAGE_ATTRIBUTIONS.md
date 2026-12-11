@@ -1,0 +1,15 @@
+﻿# Image attributions
+
+| Local file                                | Source                                               | Creator / licence                                                                  | Notes                                                                                                                                         |
+| ----------------------------------------- | ---------------------------------------------------- | ---------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------- |
+| public/images/doctor/dr-siddhartha.webp   | User-supplied ../drsiddhartha/6C1A0132.jpg           | Supplied for this commissioned website; copyright owner not independently verified | Resized WebP; original remains untouched outside application. Public publication permission needs confirmation. EXIF metadata is stripped.    |
+| public/images/doctor/portrait.webp        | Same supplied photograph                             | Same permission status                                                             | Crop and resize only; no facial alteration or replacement.                                                                                    |
+| public/images/services/*.svg (nine files) | Original vector artwork created for this application | Original project artwork; no third-party asset                                     | Non-graphic schematic illustrations, not diagnostic anatomy, patient photographs or case results. Filename corresponds to the specialty slug. |
+| src/app/icon.svg                          | Original DS monogram                                 | Original project artwork                                                           | No hospital logos or protected medical emblems.                                                                                               |
+| src/app/opengraph-image.tsx               | Original typographic sharing image                   | Original project artwork                                                           | Generated through the Next.js ImageResponse API.                                                                                              |
+
+Inter and Lora font files are distributed by @fontsource packages under the SIL Open Font License; package licences are retained in dependencies. Fonts are served locally, without Google Fonts requests.
+
+Lucide icons come from lucide-react under its ISC licence. No stock clinical photography, external hotlinks or before-and-after cases are used.
+
+scripts/prepare-assets.mjs regenerates service illustrations and photo derivatives when provided the original photo path. The crop coordinates match the supplied photograph. Update coordinates if replacing it with a different image. The script requires sharp, supplied by Next.js. No photo preparation is needed for normal installation or deployment; final assets are committed.
